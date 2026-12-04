@@ -110,8 +110,7 @@ setInterval(createPetal, 1200);
 
 
 
-// Calendar download for the confirmed wedding date.
-// Time is intentionally omitted because the wedding time was not provided.
+// Calendar download for the confirmed wedding date and time.
 function addWeddingToCalendar() {
   const ics =
 `BEGIN:VCALENDAR
@@ -120,10 +119,9 @@ PRODID:-//SubhasishAndIpshitaWedding//EN
 BEGIN:VEVENT
 UID:subhasish-ipshita-wedding-20270126@example.com
 DTSTAMP:20260815T000000Z
-DTSTART;VALUE=DATE:20270126
-DTEND;VALUE=DATE:20270127
+DTSTART;TZID=Asia/Kolkata:20270126T180000
 SUMMARY:Wedding — Subhasish & Ipshita
-LOCATION:Rajwada Banquet
+LOCATION:Rajwada Banquet & Lawn
 DESCRIPTION:Wedding celebration of Subhasish & Ipshita.
 STATUS:CONFIRMED
 END:VEVENT
@@ -240,7 +238,7 @@ if (galleryWrapper && galleryScroll) {
 
 
 function addReceptionToCalendar() {
-  const ics = `BEGIN:VCALENDAR\nVERSION:2.0\nPRODID:-//SubhasishAndIpshitaWedding//EN\nBEGIN:VEVENT\nUID:subhasish-ipshita-reception-20270128@example.com\nDTSTAMP:20260817T000000Z\nDTSTART;VALUE=DATE:20270128\nDTEND;VALUE=DATE:20270129\nSUMMARY:Reception — Subhasish & Ipshita\nLOCATION:Tirupati Balaji Banquet\nDESCRIPTION:Reception celebration of Subhasish & Ipshita.\nSTATUS:CONFIRMED\nEND:VEVENT\nEND:VCALENDAR`;
+  const ics = `BEGIN:VCALENDAR\nVERSION:2.0\nPRODID:-//SubhasishAndIpshitaWedding//EN\nBEGIN:VEVENT\nUID:subhasish-ipshita-reception-20270128@example.com\nDTSTAMP:20260817T000000Z\nDTSTART;TZID=Asia/Kolkata:20270128T180000\nSUMMARY:Reception — Subhasish & Ipshita\nLOCATION:Tirupati Balaji Banquet\nDESCRIPTION:Reception celebration of Subhasish & Ipshita.\nSTATUS:CONFIRMED\nEND:VEVENT\nEND:VCALENDAR`;
   const blob = new Blob([ics], { type: "text/calendar;charset=utf-8" });
   const url = URL.createObjectURL(blob);
   const link = document.createElement("a");
