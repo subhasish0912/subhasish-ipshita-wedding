@@ -2,7 +2,7 @@
 
 Floral wedding invitation for **Subhasish & Ipshita**.
 
-- Wedding: **26 January 2027** — Rajwada Banquet
+- Wedding: **26 January 2027** — Rajwada Banquet & Lawn
 - Reception: **28 January 2027** — Tirupati Balaji Banquet
 - Theme: **Floral**
 
