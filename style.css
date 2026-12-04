@@ -293,6 +293,13 @@ a { color: inherit; }
 
 .initials span { color: var(--gold); }
 
+.family-details {
+  padding-top: 12px;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.25rem;
+  color: var(--rose-dark) !important;
+}
+
 .floral-banner {
   min-height: 48vh;
   display: grid;
@@ -548,6 +555,31 @@ a { color: inherit; }
   font-size: .85rem;
 }
 
+.visit-heading {
+  max-width: 700px;
+  margin: 85px auto 38px;
+  text-align: center;
+}
+
+.visit-heading h2 {
+  font-size: clamp(2.4rem, 5vw, 3.6rem);
+  color: var(--rose-dark);
+  font-weight: 500;
+  margin: 8px 0 15px;
+}
+
+.visit-grid {
+  max-width: 1000px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.visit-weather { grid-column: 1 / -1; }
+.visit-weather .btn { margin-top: 16px; }
+.visit-note { text-align: center; margin: 24px auto 0; color: var(--muted); }
+
 .countdown-section {
   text-align: center;
   padding: 120px 20px;
@@ -707,6 +739,8 @@ footer p:last-child {
   .gallery-item:nth-child(n) { grid-column: span 1; }
   .gallery-item img { height: 300px; }
   .details-grid { grid-template-columns: 1fr; max-width: 520px; }
+  .visit-grid { grid-template-columns: 1fr; max-width: 520px; }
+  .visit-weather { grid-column: auto; }
 }
 
 @media (max-width: 650px) {
